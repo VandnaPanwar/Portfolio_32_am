@@ -117,7 +117,7 @@ export default function Experience() {
     {
       id: 1,
       logo: css,
-      title: "Research Intern",
+      title: "M.L Intern",
       company: "IGDTUW",
       duration: "Jun 2025 – Present",
       bullets: [
@@ -130,7 +130,7 @@ export default function Experience() {
     {
       id: 2,
       logo: css,
-      title: "Research Intern",
+      title: "M.L Intern",
       company: "Centre of Excellence – AI, IGDTUW",
       duration: "Jun 2024 – Jul 2024",
       bullets: [
